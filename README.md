@@ -1,2 +1,9 @@
-# Game-of-Life
-A collection of Conway's Game of Life implemented in various programming languages.
+<div align="center">
+  <h1>Conway's Game of Life</h1>
+</div>
+
+This is a collection of Conway's Game of Life implementations from various programming languages.
+
+## Current Implementations
+- F# - [GameOfLife.fsx](src/GameOfLife.fsx)
+- Racket - [game-of-life.rkt](src/game-of-life.rkt)
