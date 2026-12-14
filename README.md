@@ -5,6 +5,7 @@
 This is a collection of Conway's Game of Life implementations from various programming languages.
 
 ## Current Implementations
+- Common Lisp - [game-of-life.lisp](src/game-of-life.lisp)
 - F# - [GameOfLife.fsx](src/GameOfLife.fsx)
-- Racket - [game-of-life.rkt](src/game-of-life.rkt)
 - Python - [game_of_life.py](src/game_of_life.py)
+- Racket - [game-of-life.rkt](src/game-of-life.rkt)
