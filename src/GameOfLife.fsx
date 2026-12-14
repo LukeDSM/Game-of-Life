@@ -63,4 +63,4 @@ let play w h time coords =
             loop (i + 1) (nextGen world)
     loop 0 world
 
-play 10 10 10 [(1, 0); (2, 1); (2, 2); (1, 2); (0, 2)]
+play 10 10 32 [(1, 0); (2, 1); (2, 2); (1, 2); (0, 2)]
