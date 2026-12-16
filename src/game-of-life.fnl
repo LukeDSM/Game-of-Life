@@ -69,4 +69,4 @@
     (socket.sleep 0.25)
     (set world (next-gen world))))
 
-    (play 10 10 32 [2 1] [3 2] [3 3] [2 3] [1 3])
+(play 10 10 32 [2 1] [3 2] [3 3] [2 3] [1 3])
