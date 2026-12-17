@@ -33,8 +33,8 @@ let countNeighbors world pos =
     for dy = y - 1 to y + 1 do
         for dx = x - 1 to x + 1 do
             if (dy <> y || dx <> x) &&
-               0 <= dy && dy <= h - 1 &&
-               0 <= dx && dx <= w - 1 &&
+               0 <= dy && dy < h  &&
+               0 <= dx && dx < w  &&
                world[dy, dx]
             then acc <- acc + 1
     acc

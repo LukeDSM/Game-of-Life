@@ -24,8 +24,8 @@ class World:
             for dx in range(x - 1, x + 2):
                 if (
                     (dy != y or dx != x) and
-                    0 <= dy and dy <= self.height - 1 and
-                    0 <= dx and dx <= self.width - 1 and
+                    0 <= dy and dy < self.height and
+                    0 <= dx and dx < self.width and
                     self.cell(dx, dy)
                 ):
                     acc += 1
