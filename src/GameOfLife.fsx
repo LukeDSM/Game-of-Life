@@ -55,8 +55,7 @@ let nextGen world =
 let play w h time coords =
     let world = makeWorld w h coords
     let rec loop i world =
-        if i >= time then drawWorld world
-        else
+        if i < time then
             Console.Clear()
             drawWorld world
             Thread.Sleep(250)
