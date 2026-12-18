@@ -1,6 +1,8 @@
 ﻿using System;
 using System.Threading;
 
+World.Play(10, 10, 32, (1, 0), (2, 1), (2, 2), (1, 2), (0, 2));
+
 class World {
     private readonly bool[,] _contents;
     public int Width { get; }
@@ -13,6 +15,16 @@ class World {
 
         foreach (var (x, y) in initialCells) {
             _contents[y, x] = true;
+        }
+    }
+    public static void Play(int w, int h, int gens, params (int X, int Y)[] initialCells) {
+        var world = new World(w, h, initialCells);
+
+        for (int i = 0; i < gens; i++) {
+            Console.Clear();
+            world.Print();
+            Thread.Sleep(250);
+            world.Advance();
         }
     }
 
@@ -59,23 +71,6 @@ class World {
                 else if (nb != 2)
                     _contents[y, x] = false;
             }
-        }
-    }
-}
-
-class Program {
-    static void Main(string[] args) {
-        Play(10, 10, 32, (1, 0), (2, 1), (2, 2), (1, 2), (0, 2));
-    }
-
-    private static void Play(int w, int h, int gens, params (int X, int Y)[] initialCells) {
-        var world = new World(w, h, initialCells);
-
-        for (int i = 0; i < gens; i++) {
-            Console.Clear();
-            world.Print();
-            Thread.Sleep(250);
-            world.Advance();
         }
     }
 }
