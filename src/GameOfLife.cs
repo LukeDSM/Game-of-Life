@@ -17,6 +17,7 @@ class World {
             _contents[y, x] = true;
         }
     }
+
     public static void Play(int w, int h, int gens, params (int X, int Y)[] initialCells) {
         var world = new World(w, h, initialCells);
 
